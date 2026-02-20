@@ -1,0 +1,327 @@
+lastname,firstname,grade,type,advisor,dorm_parent,A,B,C,D,E,F,G,the_date
+Lin,Xin Yuan (Daphne),11,Day,Weiler,---,Sikkink,Van Wickle,Anderson,Hansen,---,Britton,Tokarski,2023-11-13 16:00:00
+Ding,Yihan (Theodore),9,Boarding,Michiels,Zilaff,Al-Jawhari,Johnson,Reynolds,Fortner,Buonincontro,A. O'Hara,Michiels,2023-11-13 16:00:00
+Oh,Eunseo,9,Boarding,R. O'Hara,Cecere,Al-Jawhari,Reynolds,Hargreaves,Fortner,Stone,A. O'Hara,Johnson,2023-11-13 16:00:00
+Li,Xiaoyu (Ella),10,Boarding,Meda,Al-Jawhari,Apperson,Kimball,Pigg,Meda,McIvor,Zanchettin,---,2023-11-13 16:30:00
+Moradi,Hashima,10,Boarding,Hansen,Buonincontro,Bradshaw,Reynolds,---,Apperson,Buonincontro,Michiels,Sikkink,2023-11-13 16:30:00
+Yu,Bingyang (Jenson),11,Boarding,Al-Jawhari,R. O'Hara,Hargreaves,Tokarski,Henry,Hansen,Weiler,Caditz,---,2023-11-13 17:00:00
+Lee,Eunsang (Edwin),11,Boarding,Cecere,Zilaff,Henkle,Fortner,---,Caditz,Buonincontro,Sathyaraj,A. O'Hara,2023-11-13 17:00:00
+Paykar,Lina,11,Boarding,Al-Jawhari,Al-Jawhari,Standley,Drugan,Tokarski,Reaves,---,Britton,A. O'Hara,2023-11-13 17:30:00
+Jang,Hani,10,Boarding,Price,Zanchettin,Apperson,Kimball,Pigg,Juan,Meda,Zanchettin,---,2023-11-13 17:30:00
+Ji,Ran (Cici),10,Boarding,Kane,Davis,---,Kimball,Hargreaves,Meda,McIvor,Henry,Sikkink,2023-11-13 17:30:00
+Boston,Jayda,10,Boarding,Hansen,Akehurst,Hansen,Drugan,Apperson,R. O'Hara,McIvor,Britton,---,2023-11-13 17:30:00
+Liu,Ruiyang (Ray),12,Boarding,Juan,Primm,Van Wickle,Caditz,Standley,Reaves,Jack,Sathyaraj,---,2023-11-13 18:30:00
+Fan,Zhenming (Vector),11,Boarding,Apperson,Zanchettin,Henkle,Fortner,Drugan,Reynolds,---,Sathyaraj,Caditz,2023-11-13 18:30:00
+Zhang,Xiyue (Eleanor),9,Boarding,R. O'Hara,R. O'Hara,Al-Jawhari,Michiels,Reynolds,Portman,Johnson,Odom,Michiels,2023-11-13 18:30:00
+Zhao,Jason Jun Xi (Jason),9,Boarding,Bradshaw,Slenning,Johnson,Tokarski,Kane,Price,A. O'Hara,Bradshaw,Henkle,2023-11-13 18:30:00
+Chen,Dengqi (Gigi),12,Boarding,Henry,Davis,Boyle,Portman,Britton,---,Hansen,---,Drugan,2023-11-13 19:00:00
+Xu,Xuanqing (Shawn),10,Boarding,Price,Akehurst,Hansen,---,Pigg,Apperson,Weiler,Drugan,Kimball,2023-11-13 19:00:00
+Mu,Yuhan (Cathy),9,Boarding,Henkle,Primm,Al-Jawhari,Britton,Slenning,Fortner,Bradshaw,Johnson,Michiels,2023-11-13 19:00:00
+Deng,Kexin (Cathy),9,Boarding,Reynolds,Buonincontro,Al-Jawhari,Slenning,Kane,Portman,Bradshaw,Johnson,Michiels,2023-11-13 19:00:00
+Kelce,Travis,PhD.,Remote,Pigg,---,Apperson,Sathyaraj,Miller,Orr,Al-Jawhari,---,Drugan, 2023-11-13 19:30:00
+Maki,Ruby,11,Day,Slenning,---,Reaves,Boyle,Meda,Caditz,---,Kimball,A. O'Hara,2023-11-13 19:30:00
+Lee,Seungwon (Mike),10,Boarding,Primm,Davis,Juan,Henry,Price,R. O'Hara,Meda,Zanchettin,---,2023-11-13 19:30:00
+Wang,Yihe (Hollis),10,Boarding,Van Wickle,Akehurst,Van Wickle,Hansen,Standley,Apperson,Kimball,---,Michiels,2023-11-13 19:30:00
+Lee,Sangkyung (Eric),10,Boarding,Britton,Buonincontro,Hansen,Al-Jawhari,Apperson,Price,Kimball,Michiels,---,2023-11-13 19:30:00
+Fang,Xuhao (Joe),12,Boarding,Perry,Zanchettin,---,Pigg,Hargreaves,Reaves,Anderson,Sathyaraj,Drugan,2023-11-13 20:00:00
+Gong,Ruiyang (Jesse),11,Boarding,Cecere,Akehurst,Reaves,Kimball,Drugan,Reynolds,Weiler,---,Drugan,2023-11-13 20:00:00
+Li,Yanling (Linda),9,Boarding,Bradshaw,R. O'Hara,Johnson,Al-Jawhari,Hargreaves,Portman,Bradshaw,Kane,Michiels,2023-11-13 20:00:00
+He,Xinbei (Carol),9,Boarding,Jelinek,Slenning,Reynolds,Al-Jawhari,Price,Portman,Fortner,Michiels,Johnson,2023-11-13 20:00:00
+Xia,Xintong (Branden),10,Boarding,Fortner,Cecere,Pigg,Kimball,Price,Sikkink,Henry,Drugan,---,2023-11-13 20:30:00
+Yiu,Tsz Lai (Edwin),9,Boarding,Reynolds,Slenning,Bradshaw,Michiels,Reynolds,Portman,Buonincontro,Michiels,Johnson,2023-11-13 20:30:00
+Liu,Moyang (Sunny),10,Boarding,Tokarski,Zanchettin,Hargreaves,Kimball,Apperson,Sikkink,Al-Jawhari,Michiels,---,2023-11-13 20:30:00
+Li,Yanxiu (Sarah),9,Boarding,Havens,Zilaff,Johnson,Al-Jawhari,Kane,Price,Bradshaw,A. O'Hara,Michiels,2023-11-13 20:30:00
+Rosenstein,Connor,9,Day,Havens,---,Kane,Al-Jawhari,Hargreaves,Portman,Bradshaw,Juan,Johnson,2023-11-14 16:30:00
+Butler,Mckale,11,Boarding,Slenning,Zilaff,Bradshaw,Henry,Price,---,Kane,Caditz,---,2023-11-14 16:30:00
+Cuffy,Don-Pharinho,11,Boarding,Reaves,Primm,---,Henry,Fortner,Al-Jawhari,Stone,Caditz,Perry,2023-11-14 16:30:00
+Olson,Zoë,9,Day,Johnson,---,Reynolds,Al-Jawhari,Slenning,Tokarski,Fortner,Johnson,Portman,2023-11-14 17:00:00
+Ko,Ara,12,Boarding,Trinh,Al-Jawhari,Van Wickle,Caditz,Standley,---,Slenning,Reaves,Sathyaraj,2023-11-14 18:30:00
+Wu,William (Billy),12,Boarding,Henry,Zanchettin,Van Wickle,Caditz,Pigg,---,Slenning,Reaves,Stone,2023-11-14 18:30:00
+Che,Yihan (Leo),10,Boarding,Portman,Davis,Apperson,---,Pigg,Meda,Kimball,Odom,Sikkink,2023-11-14 18:30:00
+Rhee,Daniel,10,Boarding,Tokarski,R. O'Hara,Standley,Reynolds,Apperson,Juan,Meda,---,Sikkink,2023-11-14 18:30:00
+Oh,Harin (Emily),9,Boarding,R. O'Hara,Slenning,Reynolds,Al-Jawhari,A. O'Hara,Price,Fortner,Michiels,Johnson,2023-11-14 19:00:00
+Wu,Yiru (Linda),9,Boarding,Boyle,Akehurst,Reynolds,Al-Jawhari,A. O'Hara,Fortner,Buonincontro,Michiels,Johnson,2023-11-14 19:00:00
+Hu,Chunwai (Mark),12,Boarding,Appel,Buonincontro,---,Pigg,Standley,Reynolds,Apperson,Sathyaraj,Zanchettin,2023-11-14 19:30:00
+Shao,Yizhou (Jeff),11,Boarding,Caditz,Al-Jawhari,Henkle,Pigg,Anderson,Hansen,Jack,Drugan,---,2023-11-14 19:30:00
+Yamazaki,Temma,10,Boarding,Primm,Primm,Hargreaves,---,R. O'Hara,Apperson,---,Zanchettin,Henkle,2023-11-14 19:30:00
+Shen,Peilin (Lucy),10,Boarding,Hale,Zilaff,Odom,---,Meda,R. O'Hara,Henry,---,Sikkink,2023-11-14 19:30:00
+Kan,Yiming (Frank),10,Boarding,Britton,Cecere,Hansen,Henry,Price,---,Anderson,Drugan,Kimball,2023-11-14 19:30:00
+Ma,Ruilin (Richard),9,Boarding,Johnson,Slenning,Johnson,Reynolds,Kane,Portman,Meda,Odom,Michiels,2023-11-14 19:30:00
+Doshi (Mom Conf),Shay,10,Day,Fortner,---,---,Hansen,Pigg,Meda,Henry,Boyle,Kimball,2023-11-14 20:00:00
+Vo,Phat Minh (Benley),12,Boarding,Stone,R. O'Hara,Anderson,Appel,Drugan,---,Anderson,Kimball,Drugan,2023-11-14 20:00:00
+Han,Zizhe (Peter),11,Boarding,Cecere,Al-Jawhari,Henkle,Anderson,Slenning,Hansen,Jack,Sathyaraj,---,2023-11-14 20:00:00
+Wu,Tangyulyu (Irene),11,Boarding,Taylor,Buonincontro,Standley,Caditz,Drugan,Hansen,---,Sathyaraj,Caditz,2023-11-14 20:00:00
+Sedik,Ahmed,10,Boarding,Kane,Slenning,Hansen,Havens,---,R. O'Hara,Henry,Odom,Van Wickle,2023-11-14 20:30:00
+Shao,Heng (Peter),9,Boarding,Kimball,Cecere,Reynolds,Johnson,Hargreaves,Meda,Fortner,Michiels,Portman,2023-11-14 20:30:00
+Wang,Muzi (Carmen),9,Boarding,Anderson,Zanchettin,Reynolds,Michiels,A. O'Hara,Meda,Johnson,Odom,Michiels,2023-11-14 20:30:00
+Allderdice,William (Will),9,Day,Kimball,---,Johnson,Drugan,Tokarski,Fortner,A. O'Hara,Odom,Bradshaw,2023-11-15 08:00:00
+Pulley,Kate,12,Day,Zanchettin,---,Anderson,Van Wickle,Standley,---,Slenning,Reaves,Sathyaraj,2023-11-15 08:00:00
+Siviglia,Olivia (Ruth),11,Day,Cecere,---,Reaves,Boyle,Anderson,Al-Jawhari,Stone,Britton,---,2023-11-15 08:00:00
+Brezina,Edward,12,Day,Sullivan,---,---,Appel,Juan,Reynolds,Apperson,Drugan,Stone,2023-11-15 08:00:00
+Boyer,Hunter,12,Day,Henry,---,Van Wickle,Appel,Price,Reynolds,---,Boyle,Sathyaraj,2023-11-15 08:00:00
+Chen,Julia,11,Day,Caditz,---,---,Fortner,Juan,Meda,Apperson,Klammer,Caditz,2023-11-15 08:00:00
+Nishar,Anushka,9,Day,Michiels,---,Al-Jawhari,Tokarski,Hargreaves,Portman,Bradshaw,Kane,Johnson,2023-11-15 08:00:00
+Palmer,Leon,12,Day,A. O'Hara,---,Standley,Slenning,Juan,---,Al-Jawhari,Britton,Zanchettin,2023-11-15 08:30:00
+Wilson,James,11,Day,Caditz,---,Hargreaves,Van Wickle,Anderson,Hansen,---,Juan,Britton,2023-11-15 08:30:00
+Kobos,Josephine (Jojo),10,Day,Grenert-Funk,---,Apperson,Havens,Slenning,Sikkink,Meda,---,Kimball,2023-11-15 08:30:00
+McAuley,Ellis,10,Day,Price,---,Bradshaw,Henry,---,Sikkink,Jack,Boyle,Kimball,2023-11-15 08:30:00
+Peizner,Jacob,10,Day,Hale,---,Hansen,Havens,---,Apperson,Meda,Klammer,Kimball,2023-11-15 08:30:00
+Domkowski,Theo,9,Day,Johnson,---,Kane,Tokarski,Reynolds,Van Wickle,Johnson,Klammer,Portman,2023-11-15 08:30:00
+Freres,Rand,12,Boarding,Appel,Davis,Henkle,Appel,Pigg,Reynolds,Buonincontro,Boyle,---,2023-11-15 08:30:00
+Kobos,Ava,12,Day,Trinh,---,Sikkink,Appel,McIvor,Reaves,Slenning,---,---,2023-11-15 09:00:00
+Azadpour,Ryan,10,Day,Britton,---,Hansen,Kimball,Apperson,Meda,Buonincontro,Boyle,---,2023-11-15 09:00:00
+Wilson,Abigail (Abby),9,Day,Reynolds,---,Johnson,Odom,Reynolds,Fortner,A. O'Hara,Slenning,Juan,2023-11-15 09:00:00
+Costello,Declan,11,Day,Caditz,---,Reaves,Anderson,Price,Al-Jawhari,---,Juan,Sathyaraj,2023-11-15 09:00:00
+Peters,Evelyn,10,Day,Grenert-Funk,---,Hansen,Henry,Pigg,Meda,Kimball,Boyle,---,2023-11-15 09:00:00
+Minagawa,Maho,12,Day,Drugan,---,Pigg,Appel,Henry,Tokarski,---,Drugan,Sathyaraj,2023-11-15 09:00:00
+Dombrow,Roman,9,Day,Henkle,---,Johnson,Fortner,A. O'Hara,Henkle,Tokarski,Bradshaw,Stone,2023-11-15 09:00:00
+Freres,Theodore (Theo),10,Boarding,Kane,R. O'Hara,---,Tokarski,R. O'Hara,Apperson,Zanchettin,Odom,Van Wickle,2023-11-15 09:00:00
+Farley,Anna (Raven),12,Day,A. O'Hara,---,Henkle,Standley,Perry,Reaves,Stone,---,A. O'Hara,2023-11-15 09:30:00
+Doumbia,Isabela (Isa),11,Day,Al-Jawhari,---,Reaves,Anderson,Perry,---,Apperson,Meda,Sathyaraj,2023-11-15 09:30:00
+Miller,Cooper,9,Day,Boyle,---,Reynolds,Britton,Slenning,Van Wickle,Fortner,Johnson,Tokarski,2023-11-15 09:30:00
+Yellepeddy,Avantika,9,Day,Jelinek,---,Kane,Slenning,Tokarski,Van Wickle,Bradshaw,Johnson,Portman,2023-11-15 09:30:00
+Ji,Sean,10,Day,Jewett,---,Apperson,---,Drugan,Odom,Zanchettin,Juan,Kimball,2023-11-15 09:30:00
+Robinson,Pia,11,Day,Sikkink,---,Juan,Standley,Fortner,---,Kimball,Meda,Sathyaraj,2023-11-15 09:30:00
+Halpin,Ruby,9,Day,Boyle,---,Kane,Odom,A. O'Hara,Henkle,Johnson,Bradshaw,Juan,2023-11-15 10:00:00
+Bailey,Josephine (Jo),9,Day,Havens,---,Kane,Johnson,A. O'Hara,Henkle,Stone,Bradshaw,Juan,2023-11-15 10:00:00
+Maxwell,Winslow,10,Day,Britton,---,Al-Jawhari,Odom,Tokarski,Sikkink,Kimball,Henry,---,2023-11-15 10:00:00
+Gantzos,Ronan,10,Day,Portman,---,Al-Jawhari,Tokarski,---,R. O'Hara,Zanchettin,Henry,Stone,2023-11-15 10:00:00
+Siegel,Avi,10,Day,Price,---,R. O'Hara,---,Tokarski,Apperson,Buonincontro,Henkle,Sikkink,2023-11-15 10:00:00
+Tubbs,Colson,12,Day,Drugan,---,Van Wickle,Portman,Standley,Reynolds,Anderson,---,Zanchettin,2023-11-15 10:30:00
+Lematta,Maija,10,Day,Primm,---,Pigg,Kimball,---,Juan,Meda,Henry,Sikkink,2023-11-15 10:30:00
+Kuni,Kendall,9,Day,Bradshaw,---,Kane,Britton,Slenning,Henkle,Johnson,Bradshaw,Juan,2023-11-15 10:30:00
+Halpin,Ellis,11,Day,Weiler,---,Standley,Anderson,---,Hansen,Anderson,Meda,Perry,2023-11-15 10:30:00
+O'Neill,Kaitlyn,12,Day,Stone,---,Henkle,Havens,Hargreaves,Reaves,Buonincontro,Britton,---,2023-11-15 10:30:00
+Tilden,Lily,12,Day,A. O'Hara,---,Van Wickle,Slenning,McIvor,---,Jack,Reaves,Jewett,2023-11-15 10:30:00
+Liu,Zimu (Mina),9,Day,Jelinek,---,Al-Jawhari,Odom,Reynolds,Portman,McIvor,Kane,Johnson,2023-11-15 10:30:00
+Do,Mason,10,Day,Tokarski,---,Hansen,Kimball,Meda,---,Henry,Price,Tokarski,2023-11-15 10:30:00
+Lematta,Kaija,10,Day,Portman,---,Hansen,Henry,R. O'Hara,Juan,Buonincontro,Meda,---,2023-11-15 11:00:00
+Kucera,Uma,11,Day,Caditz,---,Odom,Fortner,Anderson,Al-Jawhari,Apperson,Boyle,---,2023-11-15 11:00:00
+Halpin,Rohan,9,Day,Michiels,---,Juan,Britton,Slenning,Fortner,Johnson,Henkle,Bradshaw,2023-11-15 11:00:00
+Hagerman,Porter,10,Day,Hale,---,Apperson,Tokarski,R. O'Hara,Odom,---,Slenning,Sikkink,2023-11-15 11:00:00
+Notowitz,Ayla,10,Day,Van Wickle,---,Hargreaves,Henry,R. O'Hara,---,Zanchettin,Boyle,Van Wickle,2023-11-15 11:00:00
+Do,Ava,12,Day,Drugan,---,Anderson,Boyle,Henry,---,Weiler,Reaves,Britton,2023-11-15 11:00:00
+Burnham-Lefevre,Adeline (Addie),9,Day,McIvor,---,Kane,Johnson,Tokarski,Henkle,A. O'Hara,Bradshaw,Stone,2023-11-15 11:00:00
+Hatler,Isabelle,11,Day,Weiler,---,---,Fortner,Meda,Boyle,Apperson,Sathyaraj,Caditz,2023-11-15 12:30:00
+Chawla,Gyan,12,Day,A. O'Hara,---,Sikkink,Standley,Sikkink,---,Anderson,Meda,Zanchettin,2023-11-15 12:30:00
+Dogan,Selin,10,Day,Grenert-Funk,---,Bradshaw,Hansen,Apperson,Odom,Kimball,Boyle,---,2023-11-15 12:30:00
+Kellogg,Sebastian (Sebi),11,Day,Slenning,---,Standley,Tokarski,Anderson,Al-Jawhari,Kane,Britton,---,2023-11-15 12:30:00
+Shanno,Theodore (Theo),11,Day,Powers,---,Henkle,Van Wickle,Fortner,Caditz,---,Klammer,Perry,2023-11-15 12:30:00
+Tseng,Alexander (Alex),12,Day,Stone,---,Henkle,Van Wickle,Price,---,Buonincontro,---,Zanchettin,2023-11-15 12:30:00
+Walters,Mei,12,Day,Drugan,---,Hargreaves,Pigg,Perry,---,Hansen,Drugan,Britton,2023-11-15 12:30:00
+Zhou,Zhangyi (Jerry),9,Day,Havens,---,Al-Jawhari,Odom,Reynolds,Portman,Johnson,Kane,Tokarski,2023-11-15 12:30:00
+Button,Grant,12,Day,Stone,---,Anderson,Boyle,Sikkink,Odom,Slenning,Klammer,---,2023-11-15 13:00:00
+Gewecke,Catherine,11,Day,Weiler,---,Boyle,Portman,Fortner,Caditz,---,Drugan,Britton,2023-11-15 13:00:00
+Holzman,Max,10,Day,Grenert-Funk,---,R. O'Hara,Odom,Apperson,---,Zanchettin,Price,Van Wickle,2023-11-15 13:00:00
+Erdenberger,Anders,10,Day,Hale,---,---,Havens,Meda,Price,Zanchettin,Henry,Kimball,2023-11-15 13:00:00
+Mansfield,Drew,10,Day,Primm,---,R. O'Hara,Havens,Meda,Sikkink,Henry,Sathyaraj,---,2023-11-15 13:00:00
+Elabdeia,Kais,11,Boarding,Powers,Akehurst,---,Slenning,Anderson,Van Wickle,Kane,Juan,Britton,2023-11-15 13:00:00
+Gaines,Ella (Lorien),9,Day,Bradshaw,---,Hargreaves,Drugan,A. O'Hara,Fortner,McIvor,Bradshaw,Johnson,2023-11-15 13:00:00
+Kelsay,Conrad,12,Day,Odom,---,Pigg,Van Wickle,McIvor,Reynolds,---,Reaves,A. O'Hara,2023-11-15 13:30:00
+Spencer,Jacob,10,Day,Jewett,---,R. O'Hara,Havens,---,Apperson,Jack,Zanchettin,Van Wickle,2023-11-15 13:30:00
+Paul,Linnea,12,Day,Henry,---,Van Wickle,Caditz,McIvor,---,Stone,Kimball,Zanchettin,2023-11-15 13:30:00
+Zhang,Jiaming,11,Day,Slenning,---,Henkle,Fortner,Drugan,Tokarski,Weiler,Klammer,Caditz,2023-11-15 13:30:00
+Gong,Macy,12,Day,Juan,---,Anderson,Portman,Pigg,Reynolds,---,Reaves,Drugan,2023-11-15 13:30:00
+Siegel,Marley,9,Day,Michiels,---,Kane,Drugan,A. O'Hara,Price,McIvor,Johnson,Bradshaw,2023-11-15 13:30:00
+Miltenberger,Peter,11,Day,Caditz,---,Bradshaw,---,Anderson,Price,Kane,Sathyaraj,---,2023-11-15 14:00:00
+Gilster,Leif,9,Day,Reynolds,---,Al-Jawhari,Johnson,Kane,Portman,Bradshaw,Price,Juan,2023-11-15 14:00:00
+Nguyen,Hayden,10,Day,Van Wickle,---,R. O'Hara,Havens,,Apperson,---,Henkle,Sikkink,2023-11-15 14:00:00
+Compton,Christian,12,Day,Drugan,---,Henkle,---,Price,Boyle,Apperson,Reaves,Sathyaraj,2023-11-15 14:00:00
+Guerra Alcalà,Litzy,10,Boarding,Fortner,Primm,Havens,Al-Jawhari,Apperson,R. O'Hara,---,Zanchettin,Britton,2023-11-15 14:00:00
+Tieu,Benjamin,12,Day,Perry,---,Anderson,Standley,Juan,---,Slenning,Reaves,Sathyaraj,2023-11-15 14:30:00
+Rahimtoola,Zakary,10,Day,Hansen,---,Bradshaw,Henry,---,Price,Kimball,Zanchettin,Tokarski,2023-11-15 14:30:00
+Weiler,Lincoln,10,Day,Grenert-Funk,---,Apperson,Havens,Pigg,Meda,Zanchettin,---,Kimball,2023-11-15 14:30:00
+Tenginakai,Indira (Indu),9,Day,Boyle,---,Reynolds,Al-Jawhari,Tokarski,Portman,Stone,Kane,Johnson,2023-11-15 14:30:00
+Masonek,Casey,9,Day,R. O'Hara,---,Havens,Al-Jawhari,Slenning,Portman,Bradshaw,Kane,Johnson,2023-11-15 14:30:00
+Rothenfluch,Jack,11,Day,Powers,---,Reaves,Anderson,Price,Juan,Anderson,Meda,---,2023-11-15 14:30:00
+Sanghvi,Sanya,10,Day,Fortner,---,Havens,Standley,Apperson,Meda,Kimball,Zanchettin,---,2023-11-15 14:30:00
+Murray,Axel,10,Day,Jewett,---,Hansen,---,R. O'Hara,Tokarski,Henry,Odom,Henkle,2023-11-15 15:00:00
+Swift,Taylor,JD,Remote,Pigg,---,Zanchettin,Davis,---,"O'Hara, R",Meda,Henkle,Apperson,2023-11-15 14:00:00
+Tieu,Braden,9,Day,Anderson,---,Havens,Slenning,A. O'Hara,Fortner,Johnson,Henkle,Bradshaw,2023-11-15 15:00:00
+Lee,Samuel,12,Day,Juan,---,Sikkink,---,---,Price,Slenning,Britton,Zanchettin,2023-11-15 15:00:00
+Robertson,Mia,11,Day,Reaves,---,Boyle,Van Wickle,Britton,Hansen,---,Caditz,A. O'Hara,2023-11-15 15:00:00
+Smith,Riley,10,Day,Kane,---,Odom,Henry,---,Boyle,Meda,Zanchettin,Kimball,2023-11-15 15:00:00
+Jamieson,Rowan (R.E.),11,Day,Cecere,---,Hargreaves,Fortner,Pigg,Tokarski,Al-Jawhari,Caditz,---,2023-11-15 15:00:00
+Xie,ShiYu (Emma),9,Day,McIvor,---,Al-Jawhari,Michiels,Reynolds,Price,Johnson,Michiels,Portman,2023-11-15 15:00:00
+Mai,Ariel,10,Day,Meda,---,Hansen,Tokarski,Meda,R. O'Hara,Henry,Odom,---,2023-11-15 15:30:00
+Smith,Ivy,9,Day,Havens,---,Bradshaw,Michiels,Reynolds,Boyle,A. O'Hara,Price,Johnson,2023-11-15 15:30:00
+Burley,Savannah,11,Day,Weiler,---,Odom,Van Wickle,Henry,---,Kane,Caditz,Perry,2023-11-15 15:30:00
+van Arkel,Senna,12,Day,Appel,---,Boyle,Van Wickle,Standley,Reynolds,Hansen,Kimball,---,2023-11-15 15:30:00
+Jamieson,Finley,9,Day,Anderson,---,Hargreaves,Michiels,A. O'Hara,Henkle,McIvor,Johnson,Bradshaw,2023-11-15 15:30:00
+Tittel,Lauren,11,Day,Taylor,---,Sikkink,Boyle,Drugan,---,Kane,Britton,Caditz,2023-11-15 15:30:00
+Crane,Athena,10,Day,Hale,---,Apperson,Tokarski,R. O'Hara,Sikkink,Stone,---,Henkle,2023-11-15 15:30:00
+King,Mason,12,Day,Stone,---,---,Pigg,Sikkink,Reynolds,Weiler,Klammer,Sathyaraj,2023-11-15 16:00:00
+Raymond,Madeleine (Maddie),12,Day,Appel,---,Anderson,Standley,McIvor,Reynolds,Slenning,---,Zanchettin,2023-11-15 16:00:00
+Gindling,Charles (Sam),10,Day,Hansen,---,Pigg,---,Meda,R. O'Hara,Zanchettin,Henry,Tokarski,2023-11-15 16:00:00
+Plowman,Madoc,11,Day,Reaves,---,Boyle,Pigg,Fortner,Caditz,---,Drugan,Sathyaraj,2023-11-15 16:00:00
+Grover,Cyrus,9,Day,Jelinek,---,Johnson,Al-Jawhari,Slenning,Tokarski,Bradshaw,Kane,Portman,2023-11-15 16:00:00
+Camara,Adrianna,11,Day,Taylor,---,Standley,Boyle,Fortner,Meda,Apperson,---,Caditz,2023-11-15 16:00:00
+Phelps,Jasmine (Jazzy),10,Day,Britton,---,R. O'Hara,Havens,---,Al-Jawhari,Anderson,Henry,Sikkink,2023-11-15 16:00:00
+Kamineni,Ria,12,Day,Sullivan,---,Anderson,Van Wickle,McIvor,Reaves,Jack,Kimball,---,2023-11-15 16:30:00
+Stecker,Sophia,12,Day,Henry,---,Anderson,Standley,McIvor,Reaves,Weiler,Sathyaraj,---,2023-11-15 16:30:00
+Davis Lawrence,Flynn,11,Day,Taylor,---,---,Standley,Fortner,Boyle,Al-Jawhari,Klammer,Caditz,2023-11-15 16:30:00
+King,Tanner,11,Day,Sikkink,---,---,Pigg,Fortner,Caditz,Al-Jawhari,Sathyaraj,Perry,2023-11-15 16:30:00
+Mohamedy,Kamran,10,Day,Kane,---,Apperson,Hansen,---,Odom,Meda,Boyle,Kimball,2023-11-15 16:30:00
+Plato,Alexavia,10,Day,Britton,---,Hansen,Havens,R. O'Hara,Apperson,---,Price,Van Wickle,2023-11-15 16:30:00
+Guimaraes,Joel,9,Day,R. O'Hara,---,Havens,Reynolds,Kane,Van Wickle,A. O'Hara,Johnson,Stone,2023-11-16 07:30:00
+Luyties,Amélie,9,Day,McIvor,---,Havens,Odom,Kane,Henkle,A. O'Hara,Bradshaw,Johnson,2023-11-16 07:30:00
+Vallabhanath,Vikram,11,Day,Al-Jawhari,---,Reaves,Anderson,Perry,---,Apperson,Meda,Sathyaraj,2023-11-16 07:30:00
+Andres,Jack,10,Day,Hale,---,---,Hansen,Apperson,Boyle,Meda,Odom,Kimball,2023-11-16 07:30:00
+Roseman,Marin,12,Day,Trinh,---,Boyle,Caditz,Standley,---,Slenning,Reaves,Sathyaraj,2023-11-16 07:30:00
+Jewett,Max,10,Day,Fortner,---,Hansen,Kimball,Price,Tokarski,Henry,Drugan,---,2023-11-16 07:30:00
+Simpson,Maya,10,Day,Meda,---,Apperson,Odom,---,Boyle,Kimball,Zanchettin,Van Wickle,2023-11-16 08:00:00
+Iyer,Yasmin,12,Day,Perry,---,Standley,Appel,McIvor,Reynolds,Slenning,---,A. O'Hara,2023-11-16 08:00:00
+Frias,Diego,11,Day,Sikkink,---,---,Pigg,Drugan,Caditz,Kane,Juan,Drugan,2023-11-16 08:00:00
+Teherani-Ami,Etti,12,Day,Trinh,---,Henkle,Boyle,Standley,Reaves,---,Kimball,A. O'Hara,2023-11-16 08:00:00
+Ahsanuddin,Sofia,9,Day,Johnson,---,Johnson,Britton,Kane,Henkle,McIvor,Odom,Bradshaw,2023-11-16 08:00:00
+Myneni,Chandra Shriya (Shriya),11,Day,Al-Jawhari,---,Reaves,Pigg,Drugan,---,Apperson,Caditz,Drugan,2023-11-16 08:00:00
+Simpson,Owen,12,Day,Odom,---,Van Wickle,Caditz,McIvor,---,Jack,Kimball,Zanchettin,2023-11-16 08:30:00
+Mirza,Haris,11,Day,Taylor,---,---,Fortner,Meda,Caditz,Jack,Boyle,Britton,2023-11-16 08:30:00
+Azerrad,Eleanor (Elly),9,Day,Havens,---,Johnson,Britton,Reynolds,Van Wickle,Stone,Kane,Tokarski,2023-11-16 08:30:00
+Carroll,Ariel,10,Day,Portman,---,Al-Jawhari,Tokarski,Hargreaves,Apperson,---,Zanchettin,Kimball,2023-11-16 08:30:00
+Rabon,Ylana,11,Boarding,Reaves,Cecere,Juan,Henry,Fortner,Drugan,---,R. O'Hara,A. O'Hara,2023-11-16 08:30:00
+Albers,Lucas (Luke),9,Day,Bradshaw,---,Johnson,Michiels,A. O'Hara,Henkle,McIvor,Bradshaw,Stone,2023-11-16 08:30:00
+Chan,Evelyn (Evie),10,Day,Price,---,Apperson,Kimball,Price,Meda,---,Boyle,Sikkink,2023-11-16 09:00:00
+Mirza,Olivia,9,Day,Johnson,---,Havens,Reynolds,Kane,Portman,Johnson,Odom,Van Wickle,2023-11-16 09:00:00
+Rath,Sophia,12,Day,Juan,---,Pigg,Appel,Perry,Reynolds,Weiler,---,Drugan,2023-11-16 09:00:00
+Wrinn,Benjamin,11,Day,Taylor,---,Pigg,Fortner,Drugan,Odom,Weiler,Caditz,---,2023-11-16 09:00:00
+Keizer,Lincoln,9,Day,Boyle,---,Juan,Johnson,Slenning,Fortner,Bradshaw,Slenning,Portman,2023-11-16 09:30:00
+Schindler,Rebecca (Becca),9,Day,Henkle,---,Havens,Johnson,Kane,Portman,Stone,Henkle,Bradshaw,2023-11-16 09:30:00
+Rath,Brett (Nathan),12,Day,Zanchettin,---,Anderson,Van Wickle,Perry,Reynolds,Hansen,Kimball,---,2023-11-16 09:30:00
+Barnette,Stella,12,Day,Odom,---,Sikkink,Appel,Britton,Al-Jawhari,Jack,Kimball,---,2023-11-16 09:30:00
+Serra,Xavier,11,Day,Apperson,---,Apperson,Fortner,Price,Al-Jawhari,---,Caditz,Perry,2023-11-16 09:30:00
+Johnson,Elena (Ellie),11,Day,Apperson,---,Boyle,Slenning,Drugan,---,Kane,Caditz,Britton,2023-11-16 10:00:00
+Walkush,Cade,12,Day,Trinh,---,Van Wickle,Pigg,Sikkink,Odom,Slenning,---,A. O'Hara,2023-11-16 10:00:00
+Heinecke,Leoni,11,Day,Reaves,---,Reaves,Anderson,Standley,---,Al-Jawhari,Price,Perry,2023-11-16 10:00:00
+Berglund,Lucile (Lucy),10,Day,Meda,---,---,Henry,R. O'Hara,Juan,Zanchettin,Odom,Henkle,2023-11-16 10:00:00
+Hillis,Tatum,12,Day,Sullivan,---,Sikkink,Standley,Britton,Al-Jawhari,---,Price,Zanchettin,2023-11-16 10:00:00
+Mason,Brady,9,Day,Reynolds,---,Havens,Johnson,Kane,Portman,Buonincontro,Henkle,Bradshaw,2023-11-16 10:00:00
+Ferris Wayne,Tully,11,Day,Cecere,---,Hargreaves,Fortner,Perry,Caditz,---,Drugan,Drugan,2023-11-16 10:00:00
+Savage,Theodore (Theo),10,Day,Grenert-Funk,---,Havens,Hansen,---,R. O'Hara,Buonincontro,Henry,Van Wickle,2023-11-16 10:00:00
+O'Hare,Ada (A),11,Day,Reaves,---,Reaves,---,Britton,Al-Jawhari,Stone,Caditz,Perry,2023-11-16 10:30:00
+Slovic,Jia-Qi (Jia),11,Day,Taylor,---,Odom,Anderson,Britton,Hansen,Al-Jawhari,Juan,---,2023-11-16 10:30:00
+Kim,Reid,10,Day,Van Wickle,---,Apperson,Havens,---,Sikkink,Anderson,Slenning,Kimball,2023-11-16 10:30:00
+Borus,Samantha (Sam),9,Day,Boyle,---,Bradshaw,Slenning,Kane,Tokarski,Bradshaw,A. O'Hara,Johnson,2023-11-16 10:30:00
+Walkush,Lucy,10,Day,Fortner,---,Standley,Havens,R. O'Hara,Sikkink,Henry,---,Henkle,2023-11-16 10:30:00
+Jugo,Nicholas,10,Day,Meda,---,Pigg,---,Juan,Apperson,Meda,Zanchettin,Kimball,2023-11-16 10:30:00
+Boudreaux,Jack,9,Day,McIvor,---,Kane,Johnson,A. O'Hara,Henkle,McIvor,Bradshaw,Stone,2023-11-16 10:30:00
+Opsahl,Oliver,11,Day,Apperson,---,Standley,Tokarski,Anderson,Hansen,Al-Jawhari,---,A. O'Hara,2023-11-16 11:00:00
+O'Connor,Sean,12,Day,Appel,---,Anderson,Caditz,Standley,Boyle,Slenning,Reaves,---,2023-11-16 11:00:00
+Aginsky,Michelle (Mischa),9,Day,Henkle,---,Al-Jawhari,Johnson,Reynolds,Tokarski,Stone,Kane,Portman,2023-11-16 11:00:00
+Deurwaarder,Harrison,9,Day,Kimball,---,Johnson,Slenning,Reynolds,Van Wickle,A. O'Hara,Kane,Juan,2023-11-16 11:00:00
+McCoog,Parker,11,Day,Taylor,---,Reaves,Pigg,Drugan,Caditz,---,Juan,Britton,2023-11-16 12:30:00
+Saito Takasumi,Tyler,11,Day,Slenning,---,Pigg,Van Wickle,---,Caditz,Kane,Juan,Britton,2023-11-16 12:30:00
+Nicolazzo,William (Will),9,Day,McIvor,---,Johnson,Drugan,Tokarski,Price,Fortner,A. O'Hara,Bradshaw,2023-11-16 12:30:00
+Schreiber,Greta,9,Day,Kimball,---,Johnson,Tokarski,A. O'Hara,Price,Fortner,Henkle,Bradshaw,2023-11-16 12:30:00
+Saito Takasumi,Blake,9,Day,Reynolds,---,Reynolds,Odom,A. O'Hara,Van Wickle,Fortner,Johnson,Juan,2023-11-16 13:00:00
+Gibson,Charlotte,11,Day,Reaves,---,Reaves,Havens,Anderson,---,Apperson,Meda,Britton,2023-11-16 13:00:00
+Stone,Jake,10,Day,Hansen,---,Pigg,---,Apperson,Meda,Kimball,Zanchettin,Tokarski,2023-11-16 13:00:00
+Clippard,Ashmore,10,Day,Primm,---,Havens,Henry,R. O'Hara,Odom,Zanchettin,Slenning,---,2023-11-16 13:00:00
+Baldwin,Hugh,12,Day,Drugan,---,Sikkink,Van Wickle,Sikkink,Juan,---,Klammer,A. O'Hara,2023-11-16 13:00:00
+Karl,Tobias,11,Day,Caditz,---,---,Standley,Fortner,Caditz,Al-Jawhari,Boyle,Sathyaraj,2023-11-16 13:00:00
+Jacobsen,Rose,9,Day,Johnson,---,Johnson,Slenning,Kane,Henkle,McIvor,Bradshaw,Portman,2023-11-16 13:00:00
+Smith,Rowen,9,Day,R. O'Hara,---,Kane,Britton,Tokarski,Henkle,Johnson,Bradshaw,Stone,2023-11-16 13:30:00
+Young,Stuart (Stu),10,Day,Price,---,Apperson,Havens,---,Sikkink,Anderson,Meda,Kimball,2023-11-16 13:30:00
+Li,Shen (Richard),12,Day,Perry,---,Anderson,Van Wickle,Standley,Reaves,Slenning,Kimball,---,2023-11-16 13:30:00
+Geniblazo,Carlo,9,Day,Reynolds,---,Havens,Johnson,Kane,Henkle,A. O'Hara,Juan,Bradshaw,2023-11-16 13:30:00
+Welsh,Summer,11,Day,Powers,---,---,Caditz,Anderson,Hansen,Meda,Britton,Tokarski,2023-11-16 13:30:00
+Doshi,Shay,10,Day,Fortner,---,---,Hansen,Pigg,Meda,Henry,Boyle,Kimball,2023-11-16 13:30:00
+O'Brien,Samantha,9,Day,R. O'Hara,---,Johnson,Britton,Tokarski,Fortner,Stone,Henkle,Bradshaw,2023-11-16 14:00:00
+Patrick,MacLean,9,Day,Anderson,---,Kane,Britton,Tokarski,Henkle,Johnson,Price,Bradshaw,2023-11-16 14:00:00
+Young,Sarah (Sadie),10,Day,Portman,---,Apperson,Al-Jawhari,---,Boyle,Zanchettin,Price,Kimball,2023-11-16 14:00:00
+Geniblazo,Ennio,11,Day,Sikkink,---,---,Van Wickle,Standley,Boyle,Kane,Caditz,Britton,2023-11-16 14:00:00
+Fasold,Cameron,9,Day,Bradshaw,---,Kane,Johnson,A. O'Hara,Price,McIvor,Bradshaw,Henkle,2023-11-16 14:30:00
+Bullard,Zoe,12,Day,Juan,---,Odom,Appel,Meda,---,Jack,Sathyaraj,A. O'Hara,2023-11-16 14:30:00
+Garbett,Charlotte (Ell),10,Day,Van Wickle,---,Havens,---,R. O'Hara,Sikkink,Jack,Henry,Henkle,2023-11-16 14:30:00
+Qureshi,Nisma,11,Day,Al-Jawhari,---,Sikkink,Anderson,Perry,---,Kane,Slenning,Britton,2023-11-16 14:30:00
+Scott,Georgia,11,Day,Apperson,---,Odom,Fortner,Britton,R. O'Hara,---,Slenning,Perry,2023-11-16 14:30:00
+Murphy,Bridget,11,Day,Apperson,---,Boyle,Slenning,Drugan,---,Kane,Britton,Caditz,2023-11-16 15:00:00
+Fasold,Donovan,9,Day,Kimball,---,Johnson,Britton,Tokarski,Henkle,Fortner,Bradshaw,Stone,2023-11-16 15:00:00
+Collazo,Avery,10,Day,Portman,---,Hansen,Tokarski,R. O'Hara,Price,Henry,---,Henkle,2023-11-16 15:00:00
+Hendrickson,Emily,11,Day,Powers,---,Reaves,Boyle,Meda,Caditz,---,Kimball,Britton,2023-11-16 15:30:00
+Copp,Mathilde,12,Day,Odom,---,Pigg,Appel,Sikkink,---,Jack,Kimball,Sathyaraj,2023-11-16 15:30:00
+Kitzis,Margot,11,Day,Cecere,---,Boyle,Van Wickle,Pigg,Hansen,Anderson,---,Caditz,2023-11-16 15:30:00
+Raslan,Youssef,10,Day,Jewett,---,Hargreaves,Henry,R. O'Hara,Juan,Al-Jawhari,---,Sikkink,2023-11-16 15:30:00
+Batz,Finnegan (Finn),10,Day,Fortner,---,R. O'Hara,Hansen,---,Apperson,Jack,Henkle,Perry,2023-11-16 15:30:00
+Green,Abigail,10,Day,Jewett,---,R. O'Hara,Standley,Apperson,---,Buonincontro,Zanchettin,Henkle,2023-11-16 16:00:00
+Korngold,Benjamin (Ben),11,Day,Sikkink,---,---,Van Wickle,Henry,Boyle,Kane,Sathyaraj,Caditz,2023-11-16 16:00:00
+McCaffrey,Ryan (Maggie),12,Day,Juan,---,Anderson,Pigg,Juan,---,Hansen,Reaves,A. O'Hara,2023-11-16 16:00:00
+Olander,Lucas,11,Day,Cecere,---,---,Standley,Anderson,---,Kane,Al-Jawhari,A. O'Hara,2023-11-16 16:00:00
+Sendecke,Ryder,10,Day,Tokarski,---,Hansen,---,Meda,Price,Kimball,Henry,Tokarski,2023-11-16 16:00:00
+Matthews,Alexander,12,Day,Trinh,---,Henkle,Caditz,Britton,Price,Apperson,---,Zanchettin,2023-11-16 16:00:00
+Sullivan,Quinn,9,Day,McIvor,---,Kane,Odom,Reynolds,Van Wickle,A. O'Hara,Johnson,Juan,2023-11-16 16:30:00
+Bender,Nathan,11,Day,Al-Jawhari,---,Boyle,Fortner,Henry,---,Jack,Drugan,Caditz,2023-11-16 16:30:00
+Matthews,Morgan,12,Day,Zanchettin,---,Anderson,Caditz,Standley,Reaves,Slenning,Kimball,---,2023-11-16 16:30:00
+Shang,Tiantong (Emily),12,Day,Perry,---,Anderson,Havens,Britton,---,Jack,Reaves,Drugan,2023-11-16 16:30:00
+Clark,Quillan,9,Day,Michiels,---,Reynolds,Johnson,Slenning,Van Wickle,Fortner,A. O'Hara,Juan,2023-11-16 16:30:00
+Zak-Apperson,Skylar (Sky),10,Day,Jewett,---,Odom,Kimball,Meda,Sikkink,Henry,Boyle,---,2023-11-16 16:30:00
+Buonincontro,Lou,12,Day,Sullivan,---,Odom,Caditz,Standley,Reaves,Al-Jawhari,---,Sathyaraj,2023-11-17 07:30:00
+Deenadayalu,Uma,9,Day,McIvor,---,Reynolds,Michiels,Slenning,Van Wickle,Johnson,A. O'Hara,Juan,2023-11-17 07:30:00
+Grove-Fanning,Wilhelmine (Willa),12,Day,Stone,---,Henkle,Caditz,Hansen,Reaves,---,---,Jewett,2023-11-17 07:30:00
+Sadakah,William,9,Day,Boyle,---,Kane,Reynolds,Hargreaves,Portman,Johnson,Slenning,Juan,2023-11-17 07:30:00
+Wieser,Brooke,10,Day,Kane,---,Standley,Kimball,Perry,Sikkink,Henry,Meda,---,2023-11-17 07:30:00
+Kappler,Anna,10,Day,Primm,---,Apperson,Tokarski,---,Sikkink,Meda,Britton,Kimball,2023-11-17 07:30:00
+Kilburn,Lucie,10,Day,Fortner,---,Al-Jawhari,---,Apperson,Odom,Kimball,Zanchettin,Tokarski,2023-11-17 07:30:00
+Jacobson,Scarlet,12,Day,Trinh,---,Sikkink,Caditz,Juan,---,Slenning,Reaves,Sathyaraj,2023-11-17 08:00:00
+Buonincontro,Salvatore (Sal),9,Day,Anderson,---,Kane,Drugan,Tokarski,Price,A. O'Hara,Bradshaw,Johnson,2023-11-17 08:00:00
+Deenadayalu,Tejal,10,Day,Jewett,---,Hargreaves,Hansen,Meda,Juan,Kimball,Henry,---,2023-11-17 08:00:00
+Li,Athena,9,Day,Havens,---,Reynolds,Johnson,Kane,Tokarski,Meda,Odom,Portman,2023-11-17 08:00:00
+Vasanth,Catherine (Kate),9,Day,Michiels,---,Reynolds,Al-Jawhari,Slenning,Fortner,McIvor,Johnson,Portman,2023-11-17 08:00:00
+Yoo,Elliot,10,Day,Van Wickle,---,---,Hansen,Apperson,Boyle,Kimball,Drugan,Britton,2023-11-17 08:00:00
+Keene,William (Will),11,Day,Weiler,---,Sikkink,Odom,Fortner,---,Al-Jawhari,Boyle,Caditz,2023-11-17 08:00:00
+Black,Amina,11,Day,Sikkink,---,---,Anderson,Fortner,Al-Jawhari,Jack,Britton,Perry,2023-11-17 08:30:00
+Chang,Calvin,12,Day,Drugan,---,---,Pigg,McIvor,Reynolds,Weiler,Reaves,Sathyaraj,2023-11-17 08:30:00
+Cissna,Matthew,10,Day,Meda,---,R. O'Hara,Slenning,Tokarski,Apperson,Zanchettin,---,Van Wickle,2023-11-17 08:30:00
+Yan,Yifang (Derek),9,Day,Johnson,---,Al-Jawhari,Reynolds,Slenning,Fortner,McIvor,Johnson,Portman,2023-11-17 08:30:00
+Inscore,Matthew,11,Day,Slenning,---,Reaves,Pigg,Drugan,Caditz,---,Juan,Drugan,2023-11-17 09:00:00
+Greeney,Masato,10,Day,Portman,---,Bradshaw,Hansen,Price,R. O'Hara,Henry,---,Tokarski,2023-11-17 09:00:00
+Bhalerao,Jeevan,9,Day,Kimball,---,Kane,Reynolds,A. O'Hara,Van Wickle,Johnson,Price,Juan,2023-11-17 09:00:00
+Cissna,Isaac,12,Day,Perry,---,---,Pigg,Britton,Reaves,Weiler,Drugan,Drugan,2023-11-17 09:00:00
+Fujita,James,9,Day,Henkle,---,Kane,Johnson,Tokarski,Van Wickle,Bradshaw,A. O'Hara,Stone,2023-11-17 09:00:00
+Bhardwaj,Ishaan,10,Day,Tokarski,---,---,Havens,Apperson,Meda,Kimball,Britton,Sikkink,2023-11-17 09:30:00
+Kaiser,Nina,11,Day,Slenning,---,Boyle,Fortner,Drugan,Caditz,---,Britton,Drugan,2023-11-17 09:30:00
+Deng,Ava,12,Day,Perry,---,Van Wickle,Caditz,Perry,Reaves,---,---,Jewett,2023-11-17 09:30:00
+Zahr,Frederick (Freddy),9,Day,R. O'Hara,---,Havens,Al-Jawhari,Hargreaves,Fortner,Bradshaw,A. O'Hara,Johnson,2023-11-17 09:30:00
+Mygrant,Henry,12,Day,Zanchettin,---,Henkle,Boyle,Standley,Reynolds,---,Drugan,Zanchettin,2023-11-17 09:30:00
+Nakayama,Shawn,12,Day,Appel,---,Sikkink,Van Wickle,Sikkink,---,Apperson,Kimball,Jewett,2023-11-17 09:30:00
+Sharma,Ronav,9,Day,Anderson,---,Al-Jawhari,Michiels,Reynolds,Portman,McIvor,Klammer,Johnson,2023-11-17 09:30:00
+Buckley,Lily,11,Day,Apperson,---,Van Wickle,Fortner,Britton,Caditz,---,Odom,Perry,2023-11-17 10:00:00
+Ehrlich,Benjamin,11,Day,Weiler,---,Standley,---,Hargreaves,Hansen,Al-Jawhari,Kimball,Caditz,2023-11-17 10:00:00
+Putzolu,Gina,9,Day,Henkle,---,Havens,Britton,Kane,Henkle,Buonincontro,Johnson,Bradshaw,2023-11-17 10:00:00
+Kover,Leela,11,Day,Sikkink,---,Odom,Fortner,Anderson,Al-Jawhari,---,Sathyaraj,Perry,2023-11-17 10:00:00
+Gibbs,Ruby,12,Day,A. O'Hara,---,Anderson,Standley,Henry,---,Slenning,---,Zanchettin,2023-11-17 10:00:00
+Sinkford,William (Will),10,Day,Tokarski,---,Bradshaw,Henry,Tokarski,R. O'Hara,Zanchettin,Price,---,2023-11-17 10:00:00
+DuBose,Taylor,9,Day,Anderson,---,Hargreaves,Michiels,A. O'Hara,Tokarski,Johnson,Henkle,Bradshaw,2023-11-17 10:30:00
+Kover,Jaya,11,Day,Caditz,---,Reaves,Portman,---,Caditz,Al-Jawhari,Sathyaraj,Perry,2023-11-17 10:30:00
+Nelson,Lucille (Lucy),9,Day,Kimball,---,Johnson,Britton,Kane,Tokarski,Stone,Bradshaw,Henkle,2023-11-17 10:30:00
+Hsu-Chen,Athena,12,Day,Odom,---,Van Wickle,Caditz,Juan,---,Anderson,Reaves,Jewett,2023-11-17 12:00:00
+Shaffer,Lucas,10,Day,Primm,---,---,Henry,R. O'Hara,Sikkink,Anderson,Meda,Tokarski,2023-11-17 12:00:00
+Gao,Yuankai,12,Day,A. O'Hara,---,Sikkink,Caditz,McIvor,Reaves,Weiler,Sathyaraj,---,2023-11-17 12:00:00
+Paulson,Cassidy,9,Day,Jelinek,---,Al-Jawhari,Reynolds,Slenning,Tokarski,Fortner,Johnson,Portman,2023-11-17 12:00:00
+Engels,Aiden,12,Day,Sullivan,---,Henkle,Standley,---,---,Apperson,Kimball,Zanchettin,2023-11-17 12:00:00
+Rothenberg,Mattea,12,Day,Appel,---,Boyle,Appel,Pigg,Price,Slenning,Britton,---,2023-11-17 12:00:00
+Song,Yuning (Katie),9,Day,Bradshaw,---,Kane,Reynolds,Hargreaves,Van Wickle,Johnson,Juan,Portman,2023-11-17 12:00:00
+Le,Caiden,10,Day,Hansen,---,Apperson,Kimball,Pigg,Boyle,Meda,Zanchettin,---,2023-11-17 12:00:00
+Schwalbach,Joseph (Joe),11,Day,Powers,---,Standley,Anderson,Meda,Hansen,---,Sathyaraj,Tokarski,2023-11-17 12:30:00
+Hsu-Chen,Alexander,9,Day,Bradshaw,---,Havens,Al-Jawhari,Slenning,Fortner,Bradshaw,A. O'Hara,Johnson,2023-11-17 12:30:00
+Cohen,William (Will),12,Day,Odom,---,Sikkink,Caditz,McIvor,---,Slenning,Reaves,Britton,2023-11-17 12:30:00
+Duden,Jacob,12,Day,Juan,---,Henkle,---,Sikkink,Tokarski,Hansen,Price,Britton,2023-11-17 12:30:00
+Pettersson,Jacob,9,Day,Jelinek,---,Hargreaves,Al-Jawhari,Reynolds,Fortner,McIvor,A. O'Hara,Johnson,2023-11-17 12:30:00
+Lamb,Soraman (Solomon),12,Day,A. O'Hara,---,Sikkink,Standley,Sikkink,---,Apperson,Meda,Jewett,2023-11-17 13:00:00
+Moreno,Tiago,12,Day,Zanchettin,---,Boyle,Portman,Pigg,---,Slenning,Reaves,A. O'Hara,2023-11-17 13:00:00
+Lewis,Kai,10,Day,Price,---,Standley,Hansen,Tokarski,Apperson,Bradshaw,---,Drugan,2023-11-17 13:00:00
+Mena DeAutremont,Marcos,10,Day,Meda,---,R. O'Hara,Hansen,Apperson,Boyle,---,Slenning,Stone,2023-11-17 13:30:00
+Edwards,Lauren,10,Day,Hale,---,R. O'Hara,Tokarski,---,Odom,Henry,Zanchettin,Henkle,2023-11-17 13:30:00
+Min,Eric,10,Day,Van Wickle,---,---,Tokarski,Price,Sikkink,Kimball,Henry,Drugan,2023-11-17 13:30:00
+Moreno,Gabriel (Gabe),9,Day,Jelinek,---,Hargreaves,Johnson,Tokarski,Fortner,A. O'Hara,Henkle,Bradshaw,2023-11-17 13:30:00
+Hicks,Keira,9,Day,Henkle,---,Havens,Odom,A. O'Hara,Fortner,Johnson,Henkle,Bradshaw,2023-11-17 14:00:00
+Stevens,Tom,12,Day,Zanchettin,---,Anderson,Slenning,Sikkink,Reynolds,Weiler,Kimball,Britton,2023-11-17 14:00:00
+Qu,Zhi (Jane),9,Day,Michiels,---,Reynolds,Slenning,Tokarski,Meda,Fortner,A. O'Hara,Johnson,2023-11-17 14:00:00
+Sales,Aaren,11,Day,Powers,---,Standley,Portman,Anderson,Hansen,Al-Jawhari,Britton,---,2023-11-17 14:30:00
+Ettinger,Julian,12,Day,A. O'Hara,---,Van Wickle,Standley,Sikkink,Boyle,Anderson,---,A. O'Hara,2023-11-17 14:30:00
+Nagahori,Kyle,11,Day,Apperson,---,Van Wickle,Portman,Pigg,Hansen,---,Boyle,Caditz,2023-11-17 14:30:00
+Burlingame,Lola,11,Day,Reaves,---,Sikkink,Fortner,Britton,Al-Jawhari,---,Caditz,Tokarski,2023-11-17 14:30:00
+Ettinger,Evelyn,10,Day,Britton,---,Al-Jawhari,Tokarski,---,R. O'Hara,Anderson,Henry,Sikkink,2023-11-17 15:00:00
+Perry,Griffin,10,Day,Hansen,---,R. O'Hara,Havens,Price,---,Henry,Zanchettin,Van Wickle,2023-11-17 15:00:00
+Tieu,Andrew,12,Day,Odom,---,Standley,Pigg,Sikkink,Reynolds,Slenning,---,Drugan,2023-11-17 15:00:00
+Shenoy,Sameer,12,Day,Stone,---,Anderson,Pigg,Price,Reaves,Weiler,---,Drugan,2023-11-17 15:00:00
